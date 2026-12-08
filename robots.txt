@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rifatsheikh2k02-eng.github.io/sitemap.xml
